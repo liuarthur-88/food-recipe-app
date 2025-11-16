@@ -1,0 +1,27 @@
+import { cn } from "@/lib/utils"
+import HeroCTA from "@/assets/images/hero-cta.png"
+
+export const CTASections = () => {
+    return (
+        <div className="py-20 lg:py-32 bg-light-neutral-300/50 relative overflow-hidden">
+            <div className="absolute top-10 left-0 w-96 h-96">
+                <img src={HeroCTA} alt="image" className="w-full h-full object-contain rotate-135" />
+            </div>
+            <div className="absolute bottom-0 right-0 w-96 h-96">
+                <img src={HeroCTA} alt="image" className="w-full h-full object-contain rotate-135" />
+            </div>
+
+            <div className="container mx-auto px-4 text-center relative z-10">
+                <h2 className="text-4xl lg:text-6xl font-bold text-primary mb-6">Get started to cook healthy</h2>
+                <p className="text-xl lg:text-2xl text-primary mb-10 max-w-3xl mx-auto leading-relaxed">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod. Voluptatum, officiis. Consequuntur, dolores.
+                </p>
+                <button className={cn("bg-primary text-white px-10 py-5 rounded-2xl text-xl font-semibold transition-all duration-300",
+                    "transform hover:scale-105 shadow-xl hover:shadow-2xl"
+                )}>
+                    Browse Recipes
+                </button>
+            </div>
+        </div>
+    )
+}
